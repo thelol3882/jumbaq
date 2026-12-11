@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" width="100%" alt="jumbaq (жұмбақ, zhoom-BAHK): Kazakh for riddle">
+</picture>
+
 <p align="center">
   <img src="docs/images/hero.svg" width="100%" alt="jumbaq: a detective story your kids solve by searching the room you're sitting in. The evidence tag swings in, the name is typed, and two of three suspects are crossed out in red pencil.">
 </p>
